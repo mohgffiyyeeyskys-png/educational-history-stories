@@ -28,7 +28,7 @@ per act: hook 0.0-4.8 s 75/min, context 4.8-18.6 s 65/min, explain 18.6-36.8 s 4
 | S06 | 18.6-31.2 s | CUTAWAY | cold | PUSH-THROUGH | push through the hull into the cross-section: tank, bucket | PUSH@power PUSH@tank TILT_DOWN@bucket PUSH@full PUNCH@tips CRANE_DOWN@rushes DOLLY_L PUSH@wheel DOLLY_R@shaft PULL@move |
 | S07 | 31.2-36.8 s | CUTAWAY | cold | ORBIT | the bucket refilling; the half-hour tag on the bucket | PUSH@then PULL@band PUSH@half |
 | S08 | 36.8-48.2 s | PEGS | cold | MACRO-THROUGH | macro on the peg shaft under a drummer, 'MODERN MODEL' label | MACRO@in DOLLY_L@reconstruction PUSH@pegs CRANE_UP@lift PUSH@arms PUNCH@move PUSH PUSH@beat PULL@that's ORBIT_L PUSH@programmable |
-| S09 | 48.2-52.2 s | STUDY | lamp | WHIP | two historians over the open book, one shrugs: a debate, not a verdict | WHIP@historians ORBIT_R@argue CRANE_UP PULL@way |
+| S09 | 48.2-52.2 s | ARCHIVE | lamp | WHIP | two historians over the open book, one shrugs: a debate, not a verdict | WHIP@historians ORBIT_R@argue CRANE_UP PULL@way |
 | S10 | 52.2-57.4 s | POOL | golden | DISSOLVE | payoff: the boat at golden hour, water falling, drummers strike on 'drums' | CRANE_UP@but PUSH@eight TILT_DOWN@falling PULL@drums |
 
 Fill beats (no `@word`) are small drift moves that keep a long hold alive.
@@ -50,6 +50,7 @@ Caption accent words (optional color, one per sentence at most): alive, drums, p
 - **STUDY**: an engineer's workshop lit by an oil lamp; anchor: the open book, drawings of the boat
 - **CUTAWAY**: the boat's hull opened as a cross-section: tank, tipping bucket, scoop wheel, shaft; clean and readable
 - **PEGS**: macro of a turning shaft with pegs under one drummer, labeled as a modern model
+- **ARCHIVE**: a modern library: a table with a replica of the book, shelves, a desk lamp; two historians
 
 ## Cast
 

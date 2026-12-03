@@ -26,6 +26,7 @@ SETS = {
     "STUDY": "an engineer's workshop lit by an oil lamp; anchor: the open book, drawings of the boat",
     "CUTAWAY": "the boat's hull opened as a cross-section: tank, tipping bucket, scoop wheel, shaft; clean and readable",
     "PEGS": "macro of a turning shaft with pegs under one drummer, labeled as a modern model",
+    "ARCHIVE": "a modern library: a table with a replica of the book, shelves, a desk lamp; two historians",
 }
 ACTS = [  # (first setup of the act, act name)
     ("S01", "hook"), ("S03", "context"), ("S06", "explain"), ("S08", "twist"), ("S10", "payoff"),
@@ -41,7 +42,7 @@ SHOTS = [
     ("S06", (3, "power", 1), "CUTAWAY", "cold", "PUSH-THROUGH", "push through the hull into the cross-section: tank, bucket"),
     ("S07", (3, "then", 1), "CUTAWAY", "cold", "ORBIT", "the bucket refilling; the half-hour tag on the bucket"),
     ("S08", (4, "in", 1), "PEGS", "cold", "MACRO-THROUGH", "macro on the peg shaft under a drummer, 'MODERN MODEL' label"),
-    ("S09", (4, "historians", 1), "STUDY", "lamp", "WHIP", "two historians over the open book, one shrugs: a debate, not a verdict"),
+    ("S09", (4, "historians", 1), "ARCHIVE", "lamp", "WHIP", "two historians over the open book, one shrugs: a debate, not a verdict"),
     ("S10", (5, "but", 1), "POOL", "golden", "DISSOLVE", "payoff: the boat at golden hour, water falling, drummers strike on 'drums'"),
 ]
 
