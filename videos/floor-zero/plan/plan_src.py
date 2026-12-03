@@ -16,7 +16,7 @@ FPS = 30
 LEAD = 0.2        # a move starts ~6 frames before its word
 MOVE_DUR = 0.63   # ~19 frames, symmetric ease
 FAST_DUR = {"PUNCH": 0.2, "WHIP": 0.3}
-MAX_HOLD = {"hook": 1.4, "setup": 1.8, "reveal": 1.8, "twist": 1.6, "payoff": 2.2}  # longest gap before a fill beat
+MAX_HOLD = {"hook": 1.4, "setup": 1.8, "reveal": 1.8, "twist": 1.7, "payoff": 2.2}  # longest gap before a fill beat
 FILL_MOVES = ["ORBIT_R", "PUSH", "DOLLY_L", "PUSH", "ORBIT_L", "CRANE_UP"]
 
 # ---- sets, acts and their light ---------------------------------------------------------------------------------
@@ -25,25 +25,24 @@ SETS = {
     "CAB": "inside the elevator: brushed-metal walls, a handrail, the button panel, a floor display above the doors",
     "STREET": "floor zero: Alex's own city street, the same buildings in wrong colors, crowded with identical Alexes",
 }
-ACTS = [("S01", "hook"), ("S02", "setup"), ("S08", "reveal"), ("S11", "twist"), ("S13", "payoff")]
+ACTS = [("S01", "hook"), ("S02", "setup"), ("S07", "reveal"), ("S09", "twist"), ("S11", "payoff")]
 
-# ---- setups: (id, anchor (turn, word, nth), set, mood, transition in, lens / staging note) ---------------------
+# ---- takes: (id, anchor (turn, word, nth), set, mood, transition in, lens / staging note) ----------------------
+# 12 takes of ~4.4 s (animated-shorts-kit camera grammar): the camera travels inside a take and pushes in on words;
+# short dissolves only where the place changes.
 SHOTS = [
-    ("S01", (1, "imagine", 1), "LOBBY", "night", "OPEN", "wide on the lobby, the elevator glowing at the end; push in"),
-    ("S02", (2, "one", 1), "LOBBY", "night", "ORBIT", "Alex in a mustard hoodie walks into the elevator"),
-    ("S03", (3, "he", 1), "CAB", "lamp", "PUSH-THROUGH", "macro on the button panel: his finger presses 10"),
-    ("S04", (4, "but", 1), "CAB", "lamp", "PUNCH-IN", "medium on Alex; the display arrow points down"),
-    ("S05", (5, "the", 1), "CAB", "flicker", "PUNCH-IN", "the lights flicker: two dips, his face half lit"),
-    ("S06", (6, "then", 1), "CAB", "lamp", "MACRO-THROUGH", "macro on the floor display counting down to 0"),
-    ("S07", (7, "the", 1), "CAB", "lamp", "PUSH-THROUGH", "over his shoulder: the doors slide open, pale light spills in"),
-    ("S08", (8, "outside", 1), "STREET", "zero", "PUSH-THROUGH", "through the doors: his city, in the wrong colors"),
-    ("S09", (9, "every", 1), "STREET", "zero", "ORBIT", "the crowd: every walker is Alex"),
-    ("S10", (10, "hundreds", 1), "STREET", "zero", "WHIP", "high wide: hundreds of Alexes fill the street"),
-    ("S11", (11, "one", 1), "STREET", "zero", "PUNCH-IN", "one Alex stops, looks up at the lens and whispers"),
-    ("S12", (12, "then", 1), "STREET", "zero", "PUNCH-IN", "from the elevator: every Alex turns toward him"),
-    ("S13", (13, "and", 1), "CAB", "zero", "WHIP", "inside: the doors begin closing, Alex backs against the wall"),
-    ("S14", (14, "but", 1), "CAB", "zero", "PUNCH-IN", "the gap narrows; a hand slips in"),
-    ("S15", (15, "it", 1), "CAB", "zero", "MACRO-THROUGH", "macro: the same mustard sleeve and red wristband as his own"),
+    ("S01", (1, "imagine", 1), "LOBBY", "night", "OPEN", "lobby at night, the elevator glowing at the end; push in, tilt to the floor dial"),
+    ("S02", (2, "one", 1), "LOBBY", "night", "DISSOLVE-S", "Alex (straw boater, mustard vest) walks into the elevator; arc after him"),
+    ("S03", (3, "he", 1), "CAB", "lamp", "DISSOLVE", "macro on the button panel: his finger presses 10"),
+    ("S04", (4, "but", 1), "CAB", "lamp", "PUNCH-IN", "Alex medium; the down arrow lights; the lights flicker"),
+    ("S05", (6, "then", 1), "CAB", "lamp", "PUNCH-IN", "macro on the floor dial: 1, a glitch, then 0"),
+    ("S06", (7, "the", 1), "CAB", "lamp", "PUNCH-IN", "over his shoulder: the doors slide open, pale light spills in"),
+    ("S07", (8, "outside", 1), "STREET", "zero", "PUSH-THROUGH", "through the doors: his city at night, in the wrong colors"),
+    ("S08", (9, "every", 1), "STREET", "zero", "DISSOLVE-S", "the crowd: every walker is Alex; crane up to hundreds"),
+    ("S09", (11, "one", 1), "STREET", "zero", "PUNCH-IN", "one Alex stops, looks up at the lens and whispers"),
+    ("S10", (12, "then", 1), "STREET", "zero", "PUNCH-IN", "from the elevator: every Alex turns toward him"),
+    ("S11", (13, "and", 1), "CAB", "zero", "DISSOLVE", "inside: the doors begin closing, Alex backs away in shock"),
+    ("S12", (14, "hand", 1), "CAB", "zero", "MACRO-THROUGH", "macro: a hand in the gap, the same mustard sleeve and red wristband"),
 ]
 
 # ---- beats: (turn, word, nth, move) ------------------------------------------------------------------------------
@@ -76,8 +75,8 @@ TAGS = [
 ]
 
 CAST = [
-    ("Alex", "a young man of the starter family: mustard hoodie, dark jeans, white sneakers, messy dark hair, "
-             "a red wristband on his right wrist"),
+    ("Alex", "the kit's youngman: straw boater, slick dark hair, mustard vest over a cream shirt, navy trousers, "
+             "plus a red wristband on his right wrist"),
     ("the other Alexes", "exact copies of Alex, a few hundred, instanced; same clothes, same red wristband"),
 ]
 PROPS = [

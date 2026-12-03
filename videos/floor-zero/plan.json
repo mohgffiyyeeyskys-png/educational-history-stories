@@ -9,7 +9,7 @@
    "set": "LOBBY",
    "mood": "night",
    "transition": "OPEN",
-   "note": "wide on the lobby, the elevator glowing at the end; push in",
+   "note": "lobby at night, the elevator glowing at the end; push in, tilt to the floor dial",
    "end": 5.329
   },
   {
@@ -17,8 +17,8 @@
    "t": 5.329,
    "set": "LOBBY",
    "mood": "night",
-   "transition": "ORBIT",
-   "note": "Alex in a mustard hoodie walks into the elevator",
+   "transition": "DISSOLVE-S",
+   "note": "Alex (straw boater, mustard vest) walks into the elevator; arc after him",
    "end": 10.358
   },
   {
@@ -26,7 +26,7 @@
    "t": 10.358,
    "set": "CAB",
    "mood": "lamp",
-   "transition": "PUSH-THROUGH",
+   "transition": "DISSOLVE",
    "note": "macro on the button panel: his finger presses 10",
    "end": 12.376
   },
@@ -36,65 +36,47 @@
    "set": "CAB",
    "mood": "lamp",
    "transition": "PUNCH-IN",
-   "note": "medium on Alex; the display arrow points down",
-   "end": 16.499
-  },
-  {
-   "id": "S05",
-   "t": 16.499,
-   "set": "CAB",
-   "mood": "flicker",
-   "transition": "PUNCH-IN",
-   "note": "the lights flicker: two dips, his face half lit",
+   "note": "Alex medium; the down arrow lights; the lights flicker",
    "end": 18.438
   },
   {
-   "id": "S06",
+   "id": "S05",
    "t": 18.438,
    "set": "CAB",
    "mood": "lamp",
-   "transition": "MACRO-THROUGH",
-   "note": "macro on the floor display counting down to 0",
+   "transition": "PUNCH-IN",
+   "note": "macro on the floor dial: 1, a glitch, then 0",
    "end": 22.442
   },
   {
-   "id": "S07",
+   "id": "S06",
    "t": 22.442,
    "set": "CAB",
    "mood": "lamp",
-   "transition": "PUSH-THROUGH",
+   "transition": "PUNCH-IN",
    "note": "over his shoulder: the doors slide open, pale light spills in",
    "end": 24.584
   },
   {
-   "id": "S08",
+   "id": "S07",
    "t": 24.584,
    "set": "STREET",
    "mood": "zero",
    "transition": "PUSH-THROUGH",
-   "note": "through the doors: his city, in the wrong colors",
+   "note": "through the doors: his city at night, in the wrong colors",
    "end": 28.916
   },
   {
-   "id": "S09",
+   "id": "S08",
    "t": 28.916,
    "set": "STREET",
    "mood": "zero",
-   "transition": "ORBIT",
-   "note": "the crowd: every walker is Alex",
-   "end": 33.026
-  },
-  {
-   "id": "S10",
-   "t": 33.026,
-   "set": "STREET",
-   "mood": "zero",
-   "transition": "WHIP",
-   "note": "high wide: hundreds of Alexes fill the street",
+   "transition": "DISSOLVE-S",
+   "note": "the crowd: every walker is Alex; crane up to hundreds",
    "end": 35.579
   },
   {
-   "id": "S11",
+   "id": "S09",
    "t": 35.579,
    "set": "STREET",
    "mood": "zero",
@@ -103,7 +85,7 @@
    "end": 41.177
   },
   {
-   "id": "S12",
+   "id": "S10",
    "t": 41.177,
    "set": "STREET",
    "mood": "zero",
@@ -112,30 +94,21 @@
    "end": 44.261
   },
   {
-   "id": "S13",
+   "id": "S11",
    "t": 44.261,
    "set": "CAB",
    "mood": "zero",
-   "transition": "WHIP",
-   "note": "inside: the doors begin closing, Alex backs against the wall",
-   "end": 47.101
+   "transition": "DISSOLVE",
+   "note": "inside: the doors begin closing, Alex backs away in shock",
+   "end": 49.286
   },
   {
-   "id": "S14",
-   "t": 47.101,
-   "set": "CAB",
-   "mood": "zero",
-   "transition": "PUNCH-IN",
-   "note": "the gap narrows; a hand slips in",
-   "end": 51.183
-  },
-  {
-   "id": "S15",
-   "t": 51.183,
+   "id": "S12",
+   "t": 49.286,
    "set": "CAB",
    "mood": "zero",
    "transition": "MACRO-THROUGH",
-   "note": "macro: the same mustard sleeve and red wristband as his own",
+   "note": "macro: a hand in the gap, the same mustard sleeve and red wristband",
    "end": 53.35
   }
  ],
@@ -257,245 +230,245 @@
    "move": "TILT_UP",
    "dur": 0.63,
    "word": "lights",
-   "shot": "S05"
+   "shot": "S04"
   },
   {
    "t": 17.114,
    "move": "PUNCH",
    "dur": 0.2,
    "word": "flickered",
-   "shot": "S05"
+   "shot": "S04"
   },
   {
    "t": 18.438,
    "move": "PUSH",
    "dur": 0.63,
    "word": "then",
-   "shot": "S06"
+   "shot": "S05"
   },
   {
    "t": 18.969,
    "move": "MACRO",
    "dur": 0.63,
    "word": "screen",
-   "shot": "S06"
+   "shot": "S05"
   },
   {
    "t": 20.148,
    "move": "CRANE_UP",
    "dur": 0.63,
    "word": "",
-   "shot": "S06"
+   "shot": "S05"
   },
   {
    "t": 21.326,
    "move": "PUNCH",
    "dur": 0.2,
    "word": "zero",
-   "shot": "S06"
+   "shot": "S05"
   },
   {
    "t": 22.687,
    "move": "PULL",
    "dur": 0.63,
    "word": "doors",
-   "shot": "S07"
+   "shot": "S06"
   },
   {
    "t": 23.384,
    "move": "PUSH",
    "dur": 0.63,
    "word": "opened",
-   "shot": "S07"
+   "shot": "S06"
   },
   {
    "t": 24.584,
    "move": "CRANE_UP",
    "dur": 0.63,
    "word": "outside",
-   "shot": "S08"
+   "shot": "S07"
   },
   {
    "t": 25.485,
    "move": "PULL",
    "dur": 0.63,
    "word": "city",
-   "shot": "S08"
+   "shot": "S07"
   },
   {
    "t": 26.621,
    "move": "ORBIT_R",
    "dur": 0.63,
    "word": "",
-   "shot": "S08"
+   "shot": "S07"
   },
   {
    "t": 27.758,
    "move": "PUNCH",
    "dur": 0.2,
    "word": "wrong",
-   "shot": "S08"
+   "shot": "S07"
   },
   {
    "t": 28.916,
    "move": "ORBIT_R",
    "dur": 0.63,
    "word": "every",
-   "shot": "S09"
+   "shot": "S08"
   },
   {
    "t": 30.064,
    "move": "PUSH",
    "dur": 0.63,
    "word": "",
-   "shot": "S09"
+   "shot": "S08"
   },
   {
    "t": 31.212,
    "move": "PUSH",
    "dur": 0.63,
    "word": "exactly",
-   "shot": "S09"
+   "shot": "S08"
   },
   {
    "t": 31.91,
    "move": "PUNCH",
    "dur": 0.2,
    "word": "alex",
-   "shot": "S09"
+   "shot": "S08"
   },
   {
    "t": 33.026,
    "move": "CRANE_UP",
    "dur": 0.63,
    "word": "hundreds",
-   "shot": "S10"
+   "shot": "S08"
   },
   {
    "t": 33.682,
    "move": "PULL",
    "dur": 0.63,
    "word": "versions",
-   "shot": "S10"
+   "shot": "S08"
   },
   {
    "t": 34.338,
    "move": "PUSH",
    "dur": 0.63,
    "word": "himself",
-   "shot": "S10"
+   "shot": "S08"
   },
   {
    "t": 35.579,
    "move": "PUSH",
    "dur": 0.63,
    "word": "one",
-   "shot": "S11"
+   "shot": "S09"
   },
   {
    "t": 36.314,
    "move": "PUNCH",
    "dur": 0.2,
    "word": "suddenly",
-   "shot": "S11"
+   "shot": "S09"
   },
   {
    "t": 37.471,
    "move": "DOLLY_L",
    "dur": 0.63,
    "word": "",
-   "shot": "S11"
+   "shot": "S09"
   },
   {
    "t": 38.628,
    "move": "MACRO",
    "dur": 0.63,
    "word": "you're",
-   "shot": "S11"
+   "shot": "S09"
   },
   {
    "t": 40.06,
    "move": "PUNCH",
    "dur": 0.2,
    "word": "here",
-   "shot": "S11"
+   "shot": "S09"
   },
   {
    "t": 41.177,
    "move": "PULL",
    "dur": 0.63,
    "word": "then",
-   "shot": "S12"
+   "shot": "S10"
   },
   {
    "t": 41.463,
    "move": "ORBIT_L",
    "dur": 0.63,
    "word": "every",
-   "shot": "S12"
+   "shot": "S10"
   },
   {
    "t": 42.447,
    "move": "PUNCH",
    "dur": 0.2,
    "word": "turned",
-   "shot": "S12"
+   "shot": "S10"
   },
   {
    "t": 43.354,
    "move": "PUSH",
    "dur": 0.63,
    "word": "",
-   "shot": "S12"
+   "shot": "S10"
   },
   {
    "t": 44.261,
    "move": "PULL",
    "dur": 0.63,
    "word": "and",
-   "shot": "S13"
+   "shot": "S11"
   },
   {
    "t": 45.86,
    "move": "PUSH",
    "dur": 0.63,
    "word": "closing",
-   "shot": "S13"
+   "shot": "S11"
   },
   {
    "t": 47.101,
    "move": "PUSH",
    "dur": 0.63,
    "word": "but",
-   "shot": "S14"
+   "shot": "S11"
   },
   {
    "t": 48.288,
    "move": "PUNCH",
    "dur": 0.2,
    "word": "shut",
-   "shot": "S14"
+   "shot": "S11"
   },
   {
    "t": 49.286,
    "move": "MACRO",
    "dur": 0.63,
    "word": "hand",
-   "shot": "S14"
+   "shot": "S12"
   },
   {
    "t": 51.183,
    "move": "PUSH",
    "dur": 0.63,
    "word": "it",
-   "shot": "S15"
+   "shot": "S12"
   },
   {
    "t": 51.959,
    "move": "PUSH",
    "dur": 0.63,
    "word": "own",
-   "shot": "S15"
+   "shot": "S12"
   }
  ],
  "accent_words": [
