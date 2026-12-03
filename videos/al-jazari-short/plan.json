@@ -1,0 +1,502 @@
+{
+ "fps": 30,
+ "duration_s": 57.432,
+ "scratch_timings": true,
+ "shots": [
+  {
+   "id": "S01",
+   "t": 0.0,
+   "set": "POOL",
+   "mood": "dusk",
+   "transition": "OPEN",
+   "note": "macro on a drummer's hand mid-strike, pull out to the whole boat by 'boat'",
+   "end": 2.654
+  },
+  {
+   "id": "S02",
+   "t": 2.654,
+   "set": "POOL",
+   "mood": "dusk",
+   "transition": "PUNCH-IN",
+   "note": "close-up on a musician's face, then its jointed arm: a machine",
+   "end": 4.774
+  },
+  {
+   "id": "S03",
+   "t": 4.774,
+   "set": "STUDY",
+   "mood": "lamp",
+   "transition": "DISSOLVE",
+   "note": "medium on al-Jazari writing; the book's cover shows the 1206 tag",
+   "end": 9.834
+  },
+  {
+   "id": "S04",
+   "t": 9.834,
+   "set": "STUDY",
+   "mood": "lamp",
+   "transition": "PUSH-THROUGH",
+   "note": "macro onto the page's drawing of the boat",
+   "end": 11.61
+  },
+  {
+   "id": "S05",
+   "t": 11.61,
+   "set": "POOL",
+   "mood": "night",
+   "transition": "PUSH-THROUGH",
+   "note": "the drawing becomes the real pool: wide, guests, lamps; then each musician",
+   "end": 18.601
+  },
+  {
+   "id": "S06",
+   "t": 18.601,
+   "set": "CUTAWAY",
+   "mood": "cold",
+   "transition": "PUSH-THROUGH",
+   "note": "push through the hull into the cross-section: tank, bucket",
+   "end": 31.242
+  },
+  {
+   "id": "S07",
+   "t": 31.242,
+   "set": "CUTAWAY",
+   "mood": "cold",
+   "transition": "ORBIT",
+   "note": "the bucket refilling; the half-hour tag on the bucket",
+   "end": 36.78
+  },
+  {
+   "id": "S08",
+   "t": 36.78,
+   "set": "PEGS",
+   "mood": "cold",
+   "transition": "MACRO-THROUGH",
+   "note": "macro on the peg shaft under a drummer, 'MODERN MODEL' label",
+   "end": 48.186
+  },
+  {
+   "id": "S09",
+   "t": 48.186,
+   "set": "STUDY",
+   "mood": "lamp",
+   "transition": "WHIP",
+   "note": "two historians over the open book, one shrugs: a debate, not a verdict",
+   "end": 52.197
+  },
+  {
+   "id": "S10",
+   "t": 52.197,
+   "set": "POOL",
+   "mood": "golden",
+   "transition": "DISSOLVE",
+   "note": "payoff: the boat at golden hour, water falling, drummers strike on 'drums'",
+   "end": 57.432
+  }
+ ],
+ "beats": [
+  {
+   "t": 0.05,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "four",
+   "shot": "S01"
+  },
+  {
+   "t": 0.355,
+   "move": "ORBIT_R",
+   "dur": 0.63,
+   "word": "musicians",
+   "shot": "S01"
+  },
+  {
+   "t": 1.144,
+   "move": "CRANE_UP",
+   "dur": 0.63,
+   "word": "playing",
+   "shot": "S01"
+  },
+  {
+   "t": 1.969,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "boat",
+   "shot": "S01"
+  },
+  {
+   "t": 2.654,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "none",
+   "shot": "S02"
+  },
+  {
+   "t": 3.694,
+   "move": "MACRO",
+   "dur": 0.63,
+   "word": "alive",
+   "shot": "S02"
+  },
+  {
+   "t": 4.774,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "in",
+   "shot": "S03"
+  },
+  {
+   "t": 4.989,
+   "move": "MACRO",
+   "dur": 0.63,
+   "word": "twelve",
+   "shot": "S03"
+  },
+  {
+   "t": 5.886,
+   "move": "ORBIT_R",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S03"
+  },
+  {
+   "t": 6.783,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "al-jazari",
+   "shot": "S03"
+  },
+  {
+   "t": 7.921,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "book",
+   "shot": "S03"
+  },
+  {
+   "t": 8.877,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S03"
+  },
+  {
+   "t": 9.834,
+   "move": "MACRO",
+   "dur": 0.63,
+   "word": "one",
+   "shot": "S04"
+  },
+  {
+   "t": 11.045,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "boat",
+   "shot": "S04"
+  },
+  {
+   "t": 11.61,
+   "move": "CRANE_DOWN",
+   "dur": 0.63,
+   "word": "royal",
+   "shot": "S05"
+  },
+  {
+   "t": 12.444,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "parties",
+   "shot": "S05"
+  },
+  {
+   "t": 13.933,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "pool",
+   "shot": "S05"
+  },
+  {
+   "t": 14.893,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "harpist",
+   "shot": "S05"
+  },
+  {
+   "t": 15.683,
+   "move": "WHIP",
+   "dur": 0.3,
+   "word": "flute",
+   "shot": "S05"
+  },
+  {
+   "t": 16.867,
+   "move": "WHIP",
+   "dur": 0.3,
+   "word": "two",
+   "shot": "S05"
+  },
+  {
+   "t": 17.127,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "drummers",
+   "shot": "S05"
+  },
+  {
+   "t": 18.601,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "power",
+   "shot": "S06"
+  },
+  {
+   "t": 20.111,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "tank",
+   "shot": "S06"
+  },
+  {
+   "t": 21.636,
+   "move": "TILT_DOWN",
+   "dur": 0.63,
+   "word": "bucket",
+   "shot": "S06"
+  },
+  {
+   "t": 23.585,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "full",
+   "shot": "S06"
+  },
+  {
+   "t": 24.285,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "tips",
+   "shot": "S06"
+  },
+  {
+   "t": 25.64,
+   "move": "CRANE_DOWN",
+   "dur": 0.63,
+   "word": "rushes",
+   "shot": "S06"
+  },
+  {
+   "t": 26.875,
+   "move": "DOLLY_L",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S06"
+  },
+  {
+   "t": 28.109,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "wheel",
+   "shot": "S06"
+  },
+  {
+   "t": 28.979,
+   "move": "DOLLY_R",
+   "dur": 0.63,
+   "word": "shaft",
+   "shot": "S06"
+  },
+  {
+   "t": 30.558,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "move",
+   "shot": "S06"
+  },
+  {
+   "t": 31.242,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "then",
+   "shot": "S07"
+  },
+  {
+   "t": 33.341,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "band",
+   "shot": "S07"
+  },
+  {
+   "t": 35.224,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "half",
+   "shot": "S07"
+  },
+  {
+   "t": 36.78,
+   "move": "MACRO",
+   "dur": 0.63,
+   "word": "in",
+   "shot": "S08"
+  },
+  {
+   "t": 37.65,
+   "move": "DOLLY_L",
+   "dur": 0.63,
+   "word": "reconstruction",
+   "shot": "S08"
+  },
+  {
+   "t": 38.582,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "pegs",
+   "shot": "S08"
+  },
+  {
+   "t": 40.061,
+   "move": "CRANE_UP",
+   "dur": 0.63,
+   "word": "lift",
+   "shot": "S08"
+  },
+  {
+   "t": 41.11,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "arms",
+   "shot": "S08"
+  },
+  {
+   "t": 41.795,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "move",
+   "shot": "S08"
+  },
+  {
+   "t": 42.907,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S08"
+  },
+  {
+   "t": 44.02,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "beat",
+   "shot": "S08"
+  },
+  {
+   "t": 44.705,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "that's",
+   "shot": "S08"
+  },
+  {
+   "t": 45.705,
+   "move": "ORBIT_L",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S08"
+  },
+  {
+   "t": 46.705,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "programmable",
+   "shot": "S08"
+  },
+  {
+   "t": 48.186,
+   "move": "WHIP",
+   "dur": 0.3,
+   "word": "historians",
+   "shot": "S09"
+  },
+  {
+   "t": 49.109,
+   "move": "ORBIT_R",
+   "dur": 0.63,
+   "word": "argue",
+   "shot": "S09"
+  },
+  {
+   "t": 50.158,
+   "move": "CRANE_UP",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S09"
+  },
+  {
+   "t": 51.207,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "way",
+   "shot": "S09"
+  },
+  {
+   "t": 52.197,
+   "move": "CRANE_UP",
+   "dur": 0.63,
+   "word": "but",
+   "shot": "S10"
+  },
+  {
+   "t": 52.457,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "eight",
+   "shot": "S10"
+  },
+  {
+   "t": 54.035,
+   "move": "TILT_DOWN",
+   "dur": 0.63,
+   "word": "falling",
+   "shot": "S10"
+  },
+  {
+   "t": 56.222,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "drums",
+   "shot": "S10"
+  }
+ ],
+ "accent_words": [
+  "alive",
+  "drums",
+  "pegs",
+  "water"
+ ],
+ "tags": [
+  {
+   "text": "1206",
+   "t": 5.189,
+   "note": "painted on the book's cover",
+   "source": "claim 1"
+  },
+  {
+   "text": "\u00bd HOUR",
+   "t": 31.442,
+   "note": "painted on the tipping bucket",
+   "source": "claim 5"
+  },
+  {
+   "text": "MODERN MODEL",
+   "t": 36.98,
+   "note": "label on the peg shaft's frame: marks the reconstruction",
+   "source": "claim 6"
+  },
+  {
+   "text": "800 YEARS",
+   "t": 52.657,
+   "note": "carved on the boat's stern plate",
+   "source": "repeats the voice"
+  }
+ ]
+}
