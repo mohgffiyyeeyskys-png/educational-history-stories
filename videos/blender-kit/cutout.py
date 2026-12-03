@@ -229,7 +229,7 @@ def _face(c, view, expr, turn, look_up):
     elif expr == "whisper":
         c.ellipse(mx, my, 0.014, 0.012, INK)
     elif expr == "worried":
-        c.brush((mx - 0.03, my - 0.006), (mx + 0.03, my + 0.002), 0.004, 0.011, 0.004, bend=0.006)
+        c.brush((mx - 0.026, my - 0.008), (mx + 0.026, my - 0.008), 0.004, 0.011, 0.004, bend=0.012)
     else:
         c.brush((mx - 0.028, my + 0.002), (mx + 0.03, my + 0.008), 0.004, 0.011, 0.004, bend=-0.004)
 

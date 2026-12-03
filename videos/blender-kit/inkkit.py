@@ -14,7 +14,7 @@ from mathutils import Euler, Matrix, Vector
 FONT_PATH = Path(__file__).resolve().parent / "fonts/Poppins-ExtraBold.ttf"
 FPS = 30
 # transition into each setup: frames of overlap with the outgoing setup (post.py crossfades them)
-XFADE = {"OPEN": 0, "DISSOLVE": 12, "PUSH-THROUGH": 6, "MACRO-THROUGH": 6, "WHIP": 4, "ORBIT": 4, "PUNCH-IN": 3}
+XFADE = {"OPEN": 0, "DISSOLVE": 12, "DISSOLVE-S": 6, "PUSH-THROUGH": 6, "MACRO-THROUGH": 6, "WHIP": 4, "ORBIT": 4, "PUNCH-IN": 3}
 W = {}
 
 # ================================================================================================================
