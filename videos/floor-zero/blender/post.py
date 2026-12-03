@@ -117,13 +117,22 @@ def main():
            f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", args.voice, "-filter_complex", bed, "-map", "[a]",
                     "-ac", "2", str(wav)], check=True)
+    # one-pass loudnorm lands within ~1 LU: measure and trim the gain to -14 LUFS exactly
+    meas = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(wav), "-af", "ebur128=peak=true", "-f", "null", "-"],
+                          capture_output=True, text=True).stderr
+    i_lufs = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", meas)[-1])
+    gain = -14.0 - i_lufs
+    wav2 = out.with_suffix(".mix2.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af",
+                    f"volume={gain:.2f}dB,alimiter=limit=0.84:level=false", str(wav2)], check=True)
+    wav2.replace(wav)
 
     enc = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W2}x{H2}", "-r",
          str(FPS), "-i", "-", "-i", str(wav), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slow",
          "-crf", str(args.crf), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
          "-shortest", str(out)], stdin=subprocess.PIPE)
-    last = None
+    last = np.asarray(Image.open(first).convert("RGB"), dtype=np.float32) if args.allow_missing else None
     missing = 0
     for f in range(1, n + 1):
         t = (f - 1) / FPS
