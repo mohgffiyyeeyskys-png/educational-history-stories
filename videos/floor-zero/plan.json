@@ -1,0 +1,1108 @@
+{
+ "fps": 30,
+ "duration_s": 53.35,
+ "scratch_timings": true,
+ "shots": [
+  {
+   "id": "S01",
+   "t": 0.0,
+   "set": "LOBBY",
+   "mood": "night",
+   "transition": "OPEN",
+   "note": "wide on the lobby, the elevator glowing at the end; push in",
+   "end": 5.329
+  },
+  {
+   "id": "S02",
+   "t": 5.329,
+   "set": "LOBBY",
+   "mood": "night",
+   "transition": "ORBIT",
+   "note": "Alex in a mustard hoodie walks into the elevator",
+   "end": 10.358
+  },
+  {
+   "id": "S03",
+   "t": 10.358,
+   "set": "CAB",
+   "mood": "lamp",
+   "transition": "PUSH-THROUGH",
+   "note": "macro on the button panel: his finger presses 10",
+   "end": 12.376
+  },
+  {
+   "id": "S04",
+   "t": 12.376,
+   "set": "CAB",
+   "mood": "lamp",
+   "transition": "PUNCH-IN",
+   "note": "medium on Alex; the display arrow points down",
+   "end": 16.499
+  },
+  {
+   "id": "S05",
+   "t": 16.499,
+   "set": "CAB",
+   "mood": "flicker",
+   "transition": "PUNCH-IN",
+   "note": "the lights flicker: two dips, his face half lit",
+   "end": 18.438
+  },
+  {
+   "id": "S06",
+   "t": 18.438,
+   "set": "CAB",
+   "mood": "lamp",
+   "transition": "MACRO-THROUGH",
+   "note": "macro on the floor display counting down to 0",
+   "end": 22.442
+  },
+  {
+   "id": "S07",
+   "t": 22.442,
+   "set": "CAB",
+   "mood": "lamp",
+   "transition": "PUSH-THROUGH",
+   "note": "over his shoulder: the doors slide open, pale light spills in",
+   "end": 24.584
+  },
+  {
+   "id": "S08",
+   "t": 24.584,
+   "set": "STREET",
+   "mood": "zero",
+   "transition": "PUSH-THROUGH",
+   "note": "through the doors: his city, in the wrong colors",
+   "end": 28.916
+  },
+  {
+   "id": "S09",
+   "t": 28.916,
+   "set": "STREET",
+   "mood": "zero",
+   "transition": "ORBIT",
+   "note": "the crowd: every walker is Alex",
+   "end": 33.026
+  },
+  {
+   "id": "S10",
+   "t": 33.026,
+   "set": "STREET",
+   "mood": "zero",
+   "transition": "WHIP",
+   "note": "high wide: hundreds of Alexes fill the street",
+   "end": 35.579
+  },
+  {
+   "id": "S11",
+   "t": 35.579,
+   "set": "STREET",
+   "mood": "zero",
+   "transition": "PUNCH-IN",
+   "note": "one Alex stops, looks up at the lens and whispers",
+   "end": 41.177
+  },
+  {
+   "id": "S12",
+   "t": 41.177,
+   "set": "STREET",
+   "mood": "zero",
+   "transition": "PUNCH-IN",
+   "note": "from the elevator: every Alex turns toward him",
+   "end": 44.261
+  },
+  {
+   "id": "S13",
+   "t": 44.261,
+   "set": "CAB",
+   "mood": "zero",
+   "transition": "WHIP",
+   "note": "inside: the doors begin closing, Alex backs against the wall",
+   "end": 47.101
+  },
+  {
+   "id": "S14",
+   "t": 47.101,
+   "set": "CAB",
+   "mood": "zero",
+   "transition": "PUNCH-IN",
+   "note": "the gap narrows; a hand slips in",
+   "end": 51.183
+  },
+  {
+   "id": "S15",
+   "t": 51.183,
+   "set": "CAB",
+   "mood": "zero",
+   "transition": "MACRO-THROUGH",
+   "note": "macro: the same mustard sleeve and red wristband as his own",
+   "end": 53.35
+  }
+ ],
+ "beats": [
+  {
+   "t": 0.05,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "imagine",
+   "shot": "S01"
+  },
+  {
+   "t": 1.117,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "elevator",
+   "shot": "S01"
+  },
+  {
+   "t": 2.417,
+   "move": "ORBIT_R",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S01"
+  },
+  {
+   "t": 3.718,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "shouldn't",
+   "shot": "S01"
+  },
+  {
+   "t": 4.524,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S01"
+  },
+  {
+   "t": 5.329,
+   "move": "CRANE_DOWN",
+   "dur": 0.63,
+   "word": "one",
+   "shot": "S02"
+  },
+  {
+   "t": 6.236,
+   "move": "DOLLY_L",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S02"
+  },
+  {
+   "t": 7.144,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "alex",
+   "shot": "S02"
+  },
+  {
+   "t": 8.11,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S02"
+  },
+  {
+   "t": 9.076,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "elevator",
+   "shot": "S02"
+  },
+  {
+   "t": 10.358,
+   "move": "MACRO",
+   "dur": 0.63,
+   "word": "he",
+   "shot": "S03"
+  },
+  {
+   "t": 10.562,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "pressed",
+   "shot": "S03"
+  },
+  {
+   "t": 11.301,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "ten",
+   "shot": "S03"
+  },
+  {
+   "t": 12.376,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "but",
+   "shot": "S04"
+  },
+  {
+   "t": 13.88,
+   "move": "ORBIT_L",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S04"
+  },
+  {
+   "t": 15.383,
+   "move": "CRANE_DOWN",
+   "dur": 0.63,
+   "word": "down",
+   "shot": "S04"
+  },
+  {
+   "t": 16.744,
+   "move": "TILT_UP",
+   "dur": 0.63,
+   "word": "lights",
+   "shot": "S05"
+  },
+  {
+   "t": 17.114,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "flickered",
+   "shot": "S05"
+  },
+  {
+   "t": 18.438,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "then",
+   "shot": "S06"
+  },
+  {
+   "t": 18.969,
+   "move": "MACRO",
+   "dur": 0.63,
+   "word": "screen",
+   "shot": "S06"
+  },
+  {
+   "t": 20.148,
+   "move": "CRANE_UP",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S06"
+  },
+  {
+   "t": 21.326,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "zero",
+   "shot": "S06"
+  },
+  {
+   "t": 22.687,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "doors",
+   "shot": "S07"
+  },
+  {
+   "t": 23.384,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "opened",
+   "shot": "S07"
+  },
+  {
+   "t": 24.584,
+   "move": "CRANE_UP",
+   "dur": 0.63,
+   "word": "outside",
+   "shot": "S08"
+  },
+  {
+   "t": 25.485,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "city",
+   "shot": "S08"
+  },
+  {
+   "t": 26.621,
+   "move": "ORBIT_R",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S08"
+  },
+  {
+   "t": 27.758,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "wrong",
+   "shot": "S08"
+  },
+  {
+   "t": 28.916,
+   "move": "ORBIT_R",
+   "dur": 0.63,
+   "word": "every",
+   "shot": "S09"
+  },
+  {
+   "t": 30.064,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S09"
+  },
+  {
+   "t": 31.212,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "exactly",
+   "shot": "S09"
+  },
+  {
+   "t": 31.91,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "alex",
+   "shot": "S09"
+  },
+  {
+   "t": 33.026,
+   "move": "CRANE_UP",
+   "dur": 0.63,
+   "word": "hundreds",
+   "shot": "S10"
+  },
+  {
+   "t": 33.682,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "versions",
+   "shot": "S10"
+  },
+  {
+   "t": 34.338,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "himself",
+   "shot": "S10"
+  },
+  {
+   "t": 35.579,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "one",
+   "shot": "S11"
+  },
+  {
+   "t": 36.314,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "suddenly",
+   "shot": "S11"
+  },
+  {
+   "t": 37.471,
+   "move": "DOLLY_L",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S11"
+  },
+  {
+   "t": 38.628,
+   "move": "MACRO",
+   "dur": 0.63,
+   "word": "you're",
+   "shot": "S11"
+  },
+  {
+   "t": 40.06,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "here",
+   "shot": "S11"
+  },
+  {
+   "t": 41.177,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "then",
+   "shot": "S12"
+  },
+  {
+   "t": 41.463,
+   "move": "ORBIT_L",
+   "dur": 0.63,
+   "word": "every",
+   "shot": "S12"
+  },
+  {
+   "t": 42.447,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "turned",
+   "shot": "S12"
+  },
+  {
+   "t": 43.354,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "",
+   "shot": "S12"
+  },
+  {
+   "t": 44.261,
+   "move": "PULL",
+   "dur": 0.63,
+   "word": "and",
+   "shot": "S13"
+  },
+  {
+   "t": 45.86,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "closing",
+   "shot": "S13"
+  },
+  {
+   "t": 47.101,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "but",
+   "shot": "S14"
+  },
+  {
+   "t": 48.288,
+   "move": "PUNCH",
+   "dur": 0.2,
+   "word": "shut",
+   "shot": "S14"
+  },
+  {
+   "t": 49.286,
+   "move": "MACRO",
+   "dur": 0.63,
+   "word": "hand",
+   "shot": "S14"
+  },
+  {
+   "t": 51.183,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "it",
+   "shot": "S15"
+  },
+  {
+   "t": 51.959,
+   "move": "PUSH",
+   "dur": 0.63,
+   "word": "own",
+   "shot": "S15"
+  }
+ ],
+ "accent_words": [
+  "alex",
+  "hand",
+  "wrong",
+  "zero"
+ ],
+ "tags": [
+  {
+   "text": "10",
+   "t": 11.501,
+   "note": "the lit floor button",
+   "source": "story"
+  },
+  {
+   "text": "0",
+   "t": 21.526,
+   "note": "the floor display above the doors",
+   "source": "story"
+  }
+ ],
+ "words": [
+  [
+   "Imagine",
+   0.25,
+   0.621
+  ],
+  [
+   "entering",
+   0.661,
+   1.074
+  ],
+  [
+   "an",
+   1.114,
+   1.277
+  ],
+  [
+   "elevator\u2026",
+   1.317,
+   1.73
+  ],
+  [
+   "and",
+   2.32,
+   2.525
+  ],
+  [
+   "discovering",
+   2.565,
+   3.102
+  ],
+  [
+   "a",
+   3.142,
+   3.264
+  ],
+  [
+   "floor",
+   3.304,
+   3.592
+  ],
+  [
+   "that",
+   3.632,
+   3.878
+  ],
+  [
+   "shouldn't",
+   3.918,
+   4.331
+  ],
+  [
+   "exist.",
+   4.371,
+   4.659
+  ],
+  [
+   "One",
+   5.529,
+   5.734
+  ],
+  [
+   "night,",
+   5.774,
+   6.062
+  ],
+  [
+   "a",
+   6.282,
+   6.404
+  ],
+  [
+   "young",
+   6.444,
+   6.732
+  ],
+  [
+   "man",
+   6.772,
+   6.976
+  ],
+  [
+   "named",
+   7.016,
+   7.304
+  ],
+  [
+   "Alex",
+   7.344,
+   7.591
+  ],
+  [
+   "entered",
+   7.631,
+   8.002
+  ],
+  [
+   "his",
+   8.042,
+   8.247
+  ],
+  [
+   "apartment",
+   8.287,
+   8.741
+  ],
+  [
+   "building's",
+   8.781,
+   9.236
+  ],
+  [
+   "elevator.",
+   9.276,
+   9.688
+  ],
+  [
+   "He",
+   10.558,
+   10.722
+  ],
+  [
+   "pressed",
+   10.762,
+   11.133
+  ],
+  [
+   "floor",
+   11.173,
+   11.461
+  ],
+  [
+   "ten.",
+   11.501,
+   11.706
+  ],
+  [
+   "But",
+   12.576,
+   12.78
+  ],
+  [
+   "instead",
+   12.82,
+   13.192
+  ],
+  [
+   "of",
+   13.232,
+   13.395
+  ],
+  [
+   "going",
+   13.435,
+   13.723
+  ],
+  [
+   "up,",
+   13.763,
+   13.926
+  ],
+  [
+   "the",
+   14.146,
+   14.351
+  ],
+  [
+   "elevator",
+   14.391,
+   14.804
+  ],
+  [
+   "started",
+   14.844,
+   15.215
+  ],
+  [
+   "going",
+   15.255,
+   15.543
+  ],
+  [
+   "down.",
+   15.583,
+   15.829
+  ],
+  [
+   "The",
+   16.699,
+   16.904
+  ],
+  [
+   "lights",
+   16.944,
+   17.274
+  ],
+  [
+   "flickered.",
+   17.314,
+   17.768
+  ],
+  [
+   "Then",
+   18.638,
+   18.884
+  ],
+  [
+   "the",
+   18.924,
+   19.129
+  ],
+  [
+   "screen",
+   19.169,
+   19.499
+  ],
+  [
+   "displayed",
+   19.539,
+   19.993
+  ],
+  [
+   "a",
+   20.033,
+   20.155
+  ],
+  [
+   "strange",
+   20.195,
+   20.566
+  ],
+  [
+   "number\u2026",
+   20.606,
+   20.936
+  ],
+  [
+   "ZERO.",
+   21.526,
+   21.772
+  ],
+  [
+   "The",
+   22.642,
+   22.847
+  ],
+  [
+   "doors",
+   22.887,
+   23.175
+  ],
+  [
+   "slowly",
+   23.215,
+   23.544
+  ],
+  [
+   "opened.",
+   23.584,
+   23.914
+  ],
+  [
+   "Outside",
+   24.784,
+   25.155
+  ],
+  [
+   "was",
+   25.195,
+   25.4
+  ],
+  [
+   "his",
+   25.44,
+   25.645
+  ],
+  [
+   "city\u2026",
+   25.685,
+   25.931
+  ],
+  [
+   "but",
+   26.521,
+   26.726
+  ],
+  [
+   "something",
+   26.766,
+   27.22
+  ],
+  [
+   "was",
+   27.26,
+   27.465
+  ],
+  [
+   "terribly",
+   27.505,
+   27.918
+  ],
+  [
+   "wrong.",
+   27.958,
+   28.246
+  ],
+  [
+   "Every",
+   29.116,
+   29.404
+  ],
+  [
+   "person",
+   29.444,
+   29.774
+  ],
+  [
+   "walking",
+   29.814,
+   30.185
+  ],
+  [
+   "on",
+   30.225,
+   30.388
+  ],
+  [
+   "the",
+   30.428,
+   30.633
+  ],
+  [
+   "street",
+   30.673,
+   31.002
+  ],
+  [
+   "looked",
+   31.042,
+   31.372
+  ],
+  [
+   "exactly",
+   31.412,
+   31.783
+  ],
+  [
+   "like",
+   31.823,
+   32.07
+  ],
+  [
+   "Alex.",
+   32.11,
+   32.356
+  ],
+  [
+   "Hundreds",
+   33.226,
+   33.639
+  ],
+  [
+   "of",
+   33.679,
+   33.842
+  ],
+  [
+   "versions",
+   33.882,
+   34.295
+  ],
+  [
+   "of",
+   34.335,
+   34.498
+  ],
+  [
+   "himself.",
+   34.538,
+   34.909
+  ],
+  [
+   "One",
+   35.779,
+   35.984
+  ],
+  [
+   "of",
+   36.024,
+   36.187
+  ],
+  [
+   "them",
+   36.227,
+   36.474
+  ],
+  [
+   "suddenly",
+   36.514,
+   36.926
+  ],
+  [
+   "looked",
+   36.966,
+   37.296
+  ],
+  [
+   "up",
+   37.336,
+   37.499
+  ],
+  [
+   "and",
+   37.539,
+   37.744
+  ],
+  [
+   "whispered\u2026",
+   37.784,
+   38.238
+  ],
+  [
+   "\"You're",
+   38.828,
+   39.116
+  ],
+  [
+   "not",
+   39.156,
+   39.361
+  ],
+  [
+   "supposed",
+   39.401,
+   39.814
+  ],
+  [
+   "to",
+   39.854,
+   40.017
+  ],
+  [
+   "be",
+   40.057,
+   40.22
+  ],
+  [
+   "here.\"",
+   40.26,
+   40.507
+  ],
+  [
+   "Then",
+   41.377,
+   41.623
+  ],
+  [
+   "every",
+   41.663,
+   41.951
+  ],
+  [
+   "single",
+   41.991,
+   42.321
+  ],
+  [
+   "Alex",
+   42.361,
+   42.607
+  ],
+  [
+   "turned",
+   42.647,
+   42.977
+  ],
+  [
+   "toward",
+   43.017,
+   43.346
+  ],
+  [
+   "him.",
+   43.386,
+   43.591
+  ],
+  [
+   "And",
+   44.461,
+   44.666
+  ],
+  [
+   "the",
+   44.706,
+   44.911
+  ],
+  [
+   "elevator",
+   44.951,
+   45.364
+  ],
+  [
+   "doors",
+   45.404,
+   45.692
+  ],
+  [
+   "began",
+   45.732,
+   46.02
+  ],
+  [
+   "closing.",
+   46.06,
+   46.431
+  ],
+  [
+   "But",
+   47.301,
+   47.506
+  ],
+  [
+   "just",
+   47.546,
+   47.792
+  ],
+  [
+   "before",
+   47.832,
+   48.162
+  ],
+  [
+   "they",
+   48.202,
+   48.448
+  ],
+  [
+   "shut\u2026",
+   48.488,
+   48.734
+  ],
+  [
+   "a",
+   49.324,
+   49.446
+  ],
+  [
+   "hand",
+   49.486,
+   49.732
+  ],
+  [
+   "reached",
+   49.772,
+   50.144
+  ],
+  [
+   "inside.",
+   50.184,
+   50.513
+  ],
+  [
+   "It",
+   51.383,
+   51.546
+  ],
+  [
+   "was",
+   51.586,
+   51.791
+  ],
+  [
+   "Alex's",
+   51.831,
+   52.119
+  ],
+  [
+   "own",
+   52.159,
+   52.364
+  ],
+  [
+   "hand.",
+   52.404,
+   52.65
+  ]
+ ]
+}
